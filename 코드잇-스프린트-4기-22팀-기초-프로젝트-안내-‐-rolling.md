@@ -40,11 +40,11 @@
   멘토님과 함께 향후의 학습 계획을 의논합니다. 
 
 ## 협업 노하우,  좋은 팀워크를 위한 자세
-[[에티켓](https://www.notion.so/db40c59805c344b4b18a01b70dd73826?pvs=21)](https://www.notion.so/db40c59805c344b4b18a01b70dd73826?pvs=21)
-[[프로젝트 협업 가이드](https://www.notion.so/d146cac400cf43589863a16983d82bd5?pvs=21)](https://www.notion.so/d146cac400cf43589863a16983d82bd5?pvs=21) 
+- [[에티켓](https://www.notion.so/db40c59805c344b4b18a01b70dd73826?pvs=21)](https://www.notion.so/db40c59805c344b4b18a01b70dd73826?pvs=21)
+- [[프로젝트 협업 가이드](https://www.notion.so/d146cac400cf43589863a16983d82bd5?pvs=21)](https://www.notion.so/d146cac400cf43589863a16983d82bd5?pvs=21) 
 
 ## 발표
-[[발표 가이드](https://www.notion.so/090891e324174cd5af6d80f160b6ee1e?pvs=21)](https://www.notion.so/090891e324174cd5af6d80f160b6ee1e?pvs=21)
+- [[발표 가이드](https://www.notion.so/090891e324174cd5af6d80f160b6ee1e?pvs=21)](https://www.notion.so/090891e324174cd5af6d80f160b6ee1e?pvs=21)
 
 ## 🟣 중요사항 🟣
 - 학습 시간은 프로젝트용 강의장에 접속해야만 인정됩니다.
