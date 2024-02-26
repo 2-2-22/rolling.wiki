@@ -10,7 +10,7 @@
 - 소개:  추억의 롤링 페이퍼를 웹 상에서도 즐길 수 있는 플랫폼인 '롤링' 서비스를 제공된 기획과 디자인을 따라 만들어 주세요.
 - 일정: 2 / 24 (토) ~ 3 / 12 (화)
 - 난이도: 중
-- 디자인 시안: [롤링 Fimga 시안 확인하러 바로가기](https://www.figma.com/file/cbZ9PNKSFg4mS7Lf1roZlp/AAA---%E1%84%85%E1%85%A9%E1%86%AF%E1%84%85%E1%85%B5%E1%86%BC?type=design&node-id=0%3A1&mode=design&t=HhPJMSdq5WMlY0wk-1)
+- 디자인 시안: [롤링 Fimga 시안 확인하러 바로가기](https://www.figma.com/file/zijIBlaZtuJNTN9rQ7Zz03/AAA---%E1%84%85%E1%85%A9%E1%86%AF%E1%84%85%E1%85%B5%E1%86%BC?mode=dev)
 - Swagger 문서 : [롤링 Swagger 확인하러 바로가기](https://rolling-api.vercel.app/docs/)
 - API 문서 : [API 문서 확인하러 바로가기](https://www.notion.so/d9eecacf2dbd4f268baf33cd11190a78?pvs=21)
 
