@@ -4,6 +4,9 @@
   <li><a href="https://github.com/2-2-22/rolling/wiki/%5BTeam22%5D-%EA%B8%B0%EC%B4%88%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%E2%80%90-%EB%A1%A4%EB%A7%81">Intro</li>
 </ul>
 <h1>😎Team</h1>
+<ul>
+  <li><a href="https://github.com/2-2-22/rolling/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C">Intro</a></li>
+</ul>
 <details>
   <summary>Meeting Log</summary>
     <ul>
