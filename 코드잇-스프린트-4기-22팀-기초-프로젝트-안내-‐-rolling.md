@@ -21,8 +21,8 @@
 
 ## 프로젝트 정하기
 - 팀별로 아래에서 원하는 주제 하나를 선택해서 진행합니다.
-    [[오픈마인드](https://www.notion.so/7c38ac8e403b4f06bf543833acbfd9cd?pvs=21)](https://www.notion.so/7c38ac8e403b4f06bf543833acbfd9cd?pvs=21)
-    [[롤링](https://www.notion.so/11b870258db745af9037e2737462e1c2?pvs=21)](https://www.notion.so/11b870258db745af9037e2737462e1c2?pvs=21)
+    - [[오픈마인드](https://www.notion.so/7c38ac8e403b4f06bf543833acbfd9cd?pvs=21)](https://www.notion.so/7c38ac8e403b4f06bf543833acbfd9cd?pvs=21)
+    - [[롤링](https://www.notion.so/11b870258db745af9037e2737462e1c2?pvs=21)](https://www.notion.so/11b870258db745af9037e2737462e1c2?pvs=21)
     
 ## 프로젝트 기간 멘토링
 프로젝트 기간의 멘토링은 실시간 코드 리뷰(프로젝트 리뷰)라고 생각해 주시면 됩니다. 아래 방식을 추천드려요.
