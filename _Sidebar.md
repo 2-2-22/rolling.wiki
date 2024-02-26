@@ -6,15 +6,15 @@
 <h1>😎Team</h1>
 <ul>
   <li><a href="https://github.com/2-2-22/rolling/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C">Intro</a></li>
-<li><details>
+</ul>
+<details>
   <summary>Meeting Log</summary>
     <ul>
       <li><a href="#">2024-02-26</a></li>
       <li><a href="#">2024-02-25</a></li>
       <li><a href="#">2024-02-24</a></li>
     </ul>
-</details></li>
-</ul>
+</details>
 <h1>🔍Rule</h1>
 <ul>
   <li><a href="#">Team Rule</a></li>
