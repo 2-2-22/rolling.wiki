@@ -21,8 +21,8 @@
 
 ## 프로젝트 정하기
 - 팀별로 아래에서 원하는 주제 하나를 선택해서 진행합니다.
-    - [[오픈마인드](https://www.notion.so/7c38ac8e403b4f06bf543833acbfd9cd?pvs=21)](https://www.notion.so/7c38ac8e403b4f06bf543833acbfd9cd?pvs=21)
-    - [[롤링](https://www.notion.so/11b870258db745af9037e2737462e1c2?pvs=21)](https://www.notion.so/11b870258db745af9037e2737462e1c2?pvs=21)
+    - [오픈마인드](https://www.notion.so/7c38ac8e403b4f06bf543833acbfd9cd?pvs=21)
+    - [롤링](https://www.notion.so/11b870258db745af9037e2737462e1c2?pvs=21)
     
 ## 프로젝트 기간 멘토링
 프로젝트 기간의 멘토링은 실시간 코드 리뷰(프로젝트 리뷰)라고 생각해 주시면 됩니다. 아래 방식을 추천드려요.
@@ -40,11 +40,11 @@
   멘토님과 함께 향후의 학습 계획을 의논합니다. 
 
 ## 협업 노하우,  좋은 팀워크를 위한 자세
-- [[에티켓](https://www.notion.so/db40c59805c344b4b18a01b70dd73826?pvs=21)](https://www.notion.so/db40c59805c344b4b18a01b70dd73826?pvs=21)
-- [[프로젝트 협업 가이드](https://www.notion.so/d146cac400cf43589863a16983d82bd5?pvs=21)](https://www.notion.so/d146cac400cf43589863a16983d82bd5?pvs=21) 
+- [에티켓](https://www.notion.so/db40c59805c344b4b18a01b70dd73826?pvs=21)
+- [프로젝트 협업 가이드](https://www.notion.so/d146cac400cf43589863a16983d82bd5?pvs=21)
 
 ## 발표
-- [[발표 가이드](https://www.notion.so/090891e324174cd5af6d80f160b6ee1e?pvs=21)](https://www.notion.so/090891e324174cd5af6d80f160b6ee1e?pvs=21)
+- [발표 가이드](https://www.notion.so/090891e324174cd5af6d80f160b6ee1e?pvs=21)
 
 ## 🟣 중요사항 🟣
 - 학습 시간은 프로젝트용 강의장에 접속해야만 인정됩니다.
@@ -58,6 +58,5 @@
 - 3/ 12 (화)에 발표를 하고 팀별로 리팩토링 또는 부족했거나 아쉬웠던 부분을 회고하는 시간을 가집니다.
 - 팀마다 Github 레포지토리를 만들어서 진행합니다. 상호 학습 및 피드백을 위해 다른 팀의 프로젝트도 볼 수 있게 팀 레포지토리를 다른팀에게도 공유할 예정입니다.
 
-본 페이지를 통해 제공하는 모든 자료는 저작권법에 의해 보호받는 ㈜코드잇의 자산이며, 무단 사용 및 도용, 복제 및 배포를 금합니다.
-
+> 본 페이지를 통해 제공하는 모든 자료는 저작권법에 의해 보호받는 ㈜코드잇의 자산이며, 무단 사용 및 도용, 복제 및 배포를 금합니다.
 Copyright 2024 코드잇 Inc. All rights reserved.
