@@ -11,8 +11,8 @@
   <summary>Meeting Log</summary>
     <ul>
       <li><a href="#">2024-02-26</a></li>
-      <li><a href="#">2024-02-25</a></li>
       <li><a href="#">2024-02-24</a></li>
+      <li><a href="https://github.com/2-2-22/rolling/wiki/2024%E2%80%9002%E2%80%9023-meeting-log">2024-02-23</a></li>
     </ul>
 </details>
 <h1>🔍Rule</h1>
