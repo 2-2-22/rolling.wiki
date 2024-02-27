@@ -18,7 +18,7 @@
 <h1>🔍Rule</h1>
 <ul>
   <li><a href="#">Team Rule</a></li>
-  <li><a href="#">GitHub Rule</a></li>
+  <li><a href="https://github.com/2-2-22/rolling/wiki/github-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95#clone-fork">GitHub Rule</a></li>
   <li><a href="#">Commit Convention</a></li>
   <li><a href="#">Coding Convention</a></li>
 </ul>
