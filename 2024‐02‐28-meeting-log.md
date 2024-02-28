@@ -1,6 +1,24 @@
 ## 폴더 네이밍
 - 컴포넌트를 담는 폴더의 첫 글자는 대문자
 - 그 외 소문자
+```css
+api
+ ┣ mockdatas
+ ┃ ┣ background-images.json
+ ┃ ┗ profile-images.json
+ ┗ index.js
+
+components
+ ┣ Button
+ ┃ ┣ Button.jsx
+ ┃ ┣ Button.module.scss
+ ┃ ┣ ButtonToggle.jsx
+ ┃ ┣ ButtonToggle.module.scss
+ ┃ ┗ index.js
+ ┗ Header
+   ┣ Header.jsx
+   ┗ index.js
+```
 
 ## index.js 사용
 - index.js를 사용해 export 활용
