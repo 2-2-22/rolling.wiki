@@ -40,13 +40,14 @@ export { default as ButtonToggle } from './ButtonToggle';
 ### 🎳김가은
 
 ***1. 어제까지 무엇을 완료했는가?***
-- 작업
+- input, dropdown, texteditor 개발 시작
 
 ***2. 오늘 무엇을 계획하고 있는가?***
-- 작업
+-  input, dropdown, texteditor 개발 완료
+
 
 ***3. 어떤 문제점이 있거나 도움이 필요한 것이 있는가?***
-- 작업
+- 파일 네이밍, 폴더구조 컨벤션 정리가 필요합니다!
 
 ### 🦖김보경
 
