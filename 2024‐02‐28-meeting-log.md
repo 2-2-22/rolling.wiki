@@ -1,3 +1,24 @@
+## 폴더 네이밍
+- 컴포넌트를 담는 폴더의 첫 글자는 대문자
+- 그 외 소문자
+
+## index.js 사용
+- index.js를 사용해 export 활용
+```css
+Button
+ ┣ Button.jsx
+ ┣ Button.module.scss
+ ┣ ButtonToggle.jsx
+ ┣ ButtonToggle.module.scss
+ ┗ index.js
+```
+
+`index.js`
+```js
+export { default as Button } from './Button';
+export { default as ButtonToggle } from './ButtonToggle';
+```
+
 ## 🎳김가은
 
 ***1. 어제까지 무엇을 완료했는가?***
