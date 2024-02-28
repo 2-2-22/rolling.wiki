@@ -52,13 +52,13 @@ export { default as ButtonToggle } from './ButtonToggle';
 ### 🦖김보경
 
 ***1. 어제까지 무엇을 완료했는가?***
-- 작업
+- useFetch 함수 제작 및 card_list component 작업 시작
 
 ***2. 오늘 무엇을 계획하고 있는가?***
-- 작업
+- card list 이하 CardOverview component 완성
 
 ***3. 어떤 문제점이 있거나 도움이 필요한 것이 있는가?***
-- 작업
+- 서버에서 fetch할 주소에 아직 데이터가 없는듯 함 = **해결**: 임시적으로 다른 주소로 변경
 
 
 ### 🕧김진아
