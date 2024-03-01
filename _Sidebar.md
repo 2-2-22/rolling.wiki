@@ -10,6 +10,7 @@
 <details>
   <summary>Meeting Log</summary>
     <ul>
+      <li><a href="https://github.com/2-2-22/rolling/wiki/2024%E2%80%9003%E2%80%9001-meeting-log">2024-03-01</a></li>
       <li><a href="https://github.com/2-2-22/rolling/wiki/2024%E2%80%9002%E2%80%9029-meeting-log">2024-02-29</a></li>
       <li><a href="https://github.com/2-2-22/rolling/wiki/2024%E2%80%9002%E2%80%9028-meeting-log">2024-02-28</a></li>
       <li><a href="https://github.com/2-2-22/rolling/wiki/2024%E2%80%9002%E2%80%9027-meeting-log">2024-02-27</a></li>
