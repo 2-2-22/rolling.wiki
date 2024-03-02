@@ -6,6 +6,7 @@
 <h1>😎Team</h1>
 <ul>
   <li><a href="https://github.com/2-2-22/rolling/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C">Intro</a></li>
+  <li><a href="https://github.com/2-2-22/rolling/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C">1주 차 회고</a></li>
 </ul>
 <details>
   <summary>Meeting Log</summary>
