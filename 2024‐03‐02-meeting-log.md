@@ -1,5 +1,6 @@
 ## Card의 이름이 겹치는 부분
-
+- `/list` 페이지의 Card는 Card, CardList를 사용
+- `/post` 페이지의 Card는 CardPost, CardPostList 사용
 
 ## 데일리 스크럼
 ### 🎳김가은
