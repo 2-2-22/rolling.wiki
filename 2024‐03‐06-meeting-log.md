@@ -25,13 +25,15 @@
 ### 🕧김진아
 
 ***1. 어제까지 무엇을 완료했는가?***
-- 작업
+- [봉찬] CardPostListPage에서 messages fetch로 받아와서 state에 담기
+- [봉찬] edit으로 들어왔을 때 CardPost에 삭제버튼 렌더링 및 handleDelete에서 CardPost id 받아옴
 
 ***2. 오늘 무엇을 계획하고 있는가?***
-- 작업
+- [봉찬] handleDelete로 CardPost 실제 삭제
+- [봉찬] messages에 페이징 적용(무한 스크롤)
 
 ***3. 어떤 문제점이 있거나 도움이 필요한 것이 있는가?***
-- 작업
+- 없음
 
 ### 👔임채민
 
@@ -47,10 +49,12 @@
 ### 🩴정봉찬
 
 ***1. 어제까지 무엇을 완료했는가?***
-- 작업
+- [진아] CardPostListPage에서 messages fetch로 받아와서 state에 담기
+- [진아] edit으로 들어왔을 때 CardPost에 삭제버튼 렌더링 및 handleDelete에서 CardPost id 받아옴
 
 ***2. 오늘 무엇을 계획하고 있는가?***
-- 작업
+- [진아] handleDelete로 CardPost 실제 삭제
+- [진아] messages에 페이징 적용(무한 스크롤)
 
 ***3. 어떤 문제점이 있거나 도움이 필요한 것이 있는가?***
-- 작업
+- 없음
