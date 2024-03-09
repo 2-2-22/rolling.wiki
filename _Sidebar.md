@@ -7,6 +7,7 @@
 <ul>
   <li><a href="https://github.com/2-2-22/rolling/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C">Intro</a></li>
   <li><a href="https://github.com/2-2-22/rolling/wiki/1%EC%A3%BC-%EC%B0%A8-%ED%9A%8C%EA%B3%A0">1주 차 회고</a></li>
+  <li><a href="https://github.com/2-2-22/rolling/wiki/2%EC%A3%BC-%EC%B0%A8-%ED%9A%8C%EA%B3%A0">2주 차 회고</a></li>
 </ul>
 <details>
   <summary>Meeting Log</summary>
