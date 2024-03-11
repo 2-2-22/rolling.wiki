@@ -10,8 +10,8 @@
   <li><a href="https://github.com/2-2-22/rolling/wiki/2%EC%A3%BC-%EC%B0%A8-%ED%9A%8C%EA%B3%A0">2주 차 회고</a></li>
 </ul>
 <details>
-  <summary>Meeting Log</summary>
-    <ul>
+  <summary>Meeting Log(2주 차)</summary>
+  <ul>
       <li><a href="https://github.com/2-2-22/rolling/wiki/2024%E2%80%9003%E2%80%9011-meeting-log">2024-03-11</a></li>
       <li><a href="https://github.com/2-2-22/rolling/wiki/2024%E2%80%9003%E2%80%9009-meeting-log">2024-03-09</a></li>
       <li><a href="https://github.com/2-2-22/rolling/wiki/2024%E2%80%9003%E2%80%9008-meeting-log">2024-03-08</a></li>
@@ -20,6 +20,11 @@
       <li><a href="https://github.com/2-2-22/rolling/wiki/2024%E2%80%9003%E2%80%9005-meeting-log">2024-03-05</a></li>
       <li><a href="https://github.com/2-2-22/rolling/wiki/2024%E2%80%9003%E2%80%9004-meeting-log">2024-03-04</a></li>
       <li><a href="https://github.com/2-2-22/rolling/wiki/2024%E2%80%9003%E2%80%9002-meeting-log">2024-03-02</a></li>
+  </ul>
+</details>
+<details>
+  <summary>Meeting Log(1주 차)</summary>
+    <ul>
       <li><a href="https://github.com/2-2-22/rolling/wiki/2024%E2%80%9003%E2%80%9001-meeting-log">2024-03-01</a></li>
       <li><a href="https://github.com/2-2-22/rolling/wiki/2024%E2%80%9002%E2%80%9029-meeting-log">2024-02-29</a></li>
       <li><a href="https://github.com/2-2-22/rolling/wiki/2024%E2%80%9002%E2%80%9028-meeting-log">2024-02-28</a></li>
